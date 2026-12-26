@@ -1,16 +1,199 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>REDLINE X | GAMES BY DHRUV</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 22px 8%;
+    border-bottom: 1px solid #222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ed1c24;
+}
+
+header a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 850px;
+    border-radius: 12px;
+    border: 1px solid #333;
+}
+
+.tag {
+    color: #ed1c24;
+    margin-top: 35px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 70px);
+    margin: 15px 0;
+}
+
+.description {
+    color: #aaa;
+    line-height: 1.7;
+    max-width: 650px;
+    margin: 0 auto 28px;
+}
+
+.button {
+    display: inline-block;
+    background: #ed1c24;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #b90008;
+}
+
+section {
+    padding: 45px 8%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.feature {
+    background: #151515;
+    border: 1px solid #292929;
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 140px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    border-top: 1px solid #222;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 18px 5%;
+    }
+    .hero, section {
+        padding: 40px 5%;
+    }
+}
+</style>
 </head>
+
 <body>
-<h1>REDLINE X</h1>
-<p>Created to Play. Built to Explore.</p>
-<p>An offline 3D arcade racing game.</p>
-<a href="https://github.com/dhruvgupta281012-prog/dhruvgames.github.io/releases/download/v1.0/REDLINE.X.apk">
-DOWNLOAD REDLINE X
-</a>
+
+<header>
+    <div class="logo">GAMES <span>BY DHRUV</span></div>
+    <a href="../index.html">HOME</a>
+</header>
+
+<div class="hero">
+
+    <img src="../redline-x-cover.webp" alt="REDLINE X Game Cover">
+
+    <p class="tag">OFFICIAL GAME</p>
+
+    <h1>REDLINE X</h1>
+
+    <p class="description">
+        Experience exciting arcade racing in a 3D world.
+        Race against AI opponents, explore different tracks
+        and compete for victory.
+    </p>
+
+    <a class="button"
+       href="https://github.com/dhruvgupta281012-prog/dhruvgames.github.io/releases/download/v1.0/REDLINE.X.apk">
+       DOWNLOAD GAME
+    </a>
+
+</div>
+
+<section>
+    <h2>GAME FEATURES</h2>
+
+    <div class="features">
+        <div class="feature">3D Racing</div>
+        <div class="feature">Offline Mode</div>
+        <div class="feature">8 Racers</div>
+        <div class="feature">3 Laps</div>
+        <div class="feature">Nitro Boost</div>
+        <div class="feature">Multiple Tracks</div>
+    </div>
+</section>
+
+<section>
+    <h2>GAMEPLAY GALLERY</h2>
+
+    <div class="gallery">
+        <img src="../gameplay1.png" alt="Gameplay 1">
+        <img src="../gameplay2.png" alt="Gameplay 2">
+        <img src="../gameplay3.png" alt="Gameplay 3">
+    </div>
+</section>
+
+<footer>
+    © 2026 GAMES BY DHRUV. All Rights Reserved.
+</footer>
+
 </body>
 </html>
