@@ -1,29 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Games by Dhruv</title>
+
+<title>Games by Dhruv | Official Gaming Studio</title>
+<meta name="description" content="Games by Dhruv - Discover and download exciting games developed by Dhruv.">
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
     background: #080808;
-    color: white;
+    color: #fff;
     font-family: Arial, sans-serif;
 }
 
 header {
-    padding: 22px 7%;
+    padding: 20px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-bottom: 1px solid #252525;
+    background: #0c0c0c;
+    border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .logo {
@@ -31,36 +39,41 @@ header {
     font-weight: bold;
 }
 
-.logo span {
+.logo span, .red {
     color: #ff3030;
 }
 
 nav a {
-    color: white;
+    color: #ddd;
     text-decoration: none;
-    margin-left: 18px;
+    margin-left: 22px;
     font-size: 14px;
 }
 
+nav a:hover {
+    color: #ff3030;
+}
+
 .hero {
+    min-height: 390px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 100px 20px;
-    background: radial-gradient(circle, #351010, #080808 70%);
+    padding: 70px 20px;
+    background: radial-gradient(ellipse, #481414, #080808 70%);
 }
 
 .hero h1 {
-    font-size: 48px;
+    font-size: clamp(36px, 6vw, 58px);
     margin-bottom: 15px;
-}
-
-.hero h1 span {
-    color: #ff3030;
 }
 
 .hero p {
     color: #aaa;
-    font-size: 16px;
     margin-bottom: 30px;
+    font-size: 17px;
 }
 
 .button {
@@ -68,18 +81,25 @@ nav a {
     background: #ff3030;
     color: white;
     padding: 14px 28px;
-    border-radius: 5px;
+    border-radius: 6px;
     text-decoration: none;
     font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #d71919;
+    transform: translateY(-3px);
 }
 
 section {
-    padding: 60px 7%;
+    padding: 65px 7%;
 }
 
-section h2 {
+.section-title {
     font-size: 30px;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
 .game {
@@ -87,29 +107,83 @@ section h2 {
     border: 1px solid #292929;
     border-radius: 12px;
     overflow: hidden;
-    max-width: 420px;
+    max-width: 650px;
+    transition: 0.3s;
+}
+
+.game:hover {
+    border-color: #ff3030;
+    transform: translateY(-5px);
 }
 
 .game img {
     width: 100%;
-    height: 210px;
+    height: 300px;
+    display: block;
     object-fit: cover;
-    background: #292929;
+    background: #222;
 }
 
 .game-info {
-    padding: 22px;
+    padding: 25px;
 }
 
 .game-info h3 {
-    font-size: 24px;
-    margin-bottom: 10px;
+    font-size: 27px;
+    margin-bottom: 12px;
 }
 
 .game-info p {
     color: #aaa;
+    line-height: 1.7;
     margin-bottom: 20px;
-    line-height: 1.5;
+}
+
+.status {
+    display: inline-block;
+    color: #ff5555;
+    border: 1px solid #713030;
+    background: #291010;
+    padding: 6px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.feature {
+    background: #242424;
+    border: 1px solid #333;
+    padding: 10px 15px;
+    border-radius: 6px;
+    color: #ddd;
+    font-size: 13px;
+}
+
+.download {
+    background: linear-gradient(120deg, #241010, #101010);
+    text-align: center;
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+}
+
+.download p {
+    color: #aaa;
+    margin: 15px auto 25px;
+    line-height: 1.7;
+    max-width: 550px;
+}
+
+.disabled {
+    background: #444;
+    color: #bbb;
+    cursor: not-allowed;
 }
 
 .about {
@@ -119,7 +193,7 @@ section h2 {
 
 .about p {
     color: #aaa;
-    max-width: 600px;
+    max-width: 650px;
     margin: auto;
     line-height: 1.8;
 }
@@ -129,6 +203,31 @@ footer {
     padding: 25px;
     color: #777;
     border-top: 1px solid #252525;
+    font-size: 13px;
+}
+
+@media(max-width:600px) {
+    header {
+        padding: 17px 5%;
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    nav a {
+        margin: 0 9px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    .game img {
+        height: 220px;
+    }
+
+    .hero {
+        min-height: 320px;
+    }
 }
 </style>
 </head>
@@ -137,51 +236,92 @@ footer {
 
 <header>
     <div class="logo">GAMES <span>BY DHRUV</span></div>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#games">Games</a>
+        <a href="#download">Download</a>
         <a href="#about">About</a>
     </nav>
 </header>
 
 <div class="hero" id="home">
-    <h1>GAMES BY <span>DHRUV</span></h1>
+    <h1>GAMES BY <span class="red">DHRUV</span></h1>
     <p>Created to Play. Built to Explore.</p>
     <a href="#games" class="button">EXPLORE GAMES</a>
 </div>
 
 <section id="games">
-    <h2>Featured Games</h2>
+    <h2 class="section-title">Featured Games<span class="red">.</span></h2>
 
     <div class="game">
-        <img src="https://placehold.co/600x350/181818/ff3030?text=REDLINE+X"
-        alt="REDLINE X">
+
+        <img src="redline-x-cover.webp"
+        alt="REDLINE X Racing Game">
 
         <div class="game-info">
+
+            <span class="status">ANDROID • OFFLINE RACING</span>
+
             <h3>REDLINE X</h3>
+
             <p>
                 Experience exciting arcade racing.
-                Race against AI opponents and become
-                the ultimate champion.
+                Race against AI opponents, explore different
+                tracks and become the ultimate champion.
             </p>
 
-            <a href="#" class="button">COMING SOON</a>
+            <div class="features">
+                <span class="feature">3D Racing</span>
+                <span class="feature">AI Opponents</span>
+                <span class="feature">Offline Gameplay</span>
+                <span class="feature">Multiple Tracks</span>
+            </div>
+
+            <a href="#download" class="button">VIEW GAME</a>
+
         </div>
     </div>
 </section>
 
-<section class="about" id="about">
-    <h2>About Developer</h2>
+<section class="download" id="download">
+
+    <h2 class="section-title">
+        DOWNLOAD <span class="red">REDLINE X</span>
+    </h2>
+
     <p>
-        Welcome to Games by Dhruv.
-        An independent game development brand
-        focused on creating exciting gaming experiences.
-        Explore our games and stay tuned for new releases.
+        Get ready to race! The REDLINE X Android
+        download will be available here soon.
     </p>
+
+    <span class="button disabled">
+        DOWNLOAD COMING SOON
+    </span>
+
+</section>
+
+<section class="about" id="about">
+
+    <h2 class="section-title">
+        ABOUT <span class="red">DEVELOPER</span>
+    </h2>
+
+    <p>
+        Welcome to Games by Dhruv, an independent
+        game development brand focused on creating
+        exciting gaming experiences.
+
+        Our goal is to build games that bring
+        entertainment, creativity and fun to players.
+    </p>
+
 </section>
 
 <footer>
     © 2026 Games by Dhruv. All Rights Reserved.
+    <br><br>
+    Created by Dhruv
 </footer>
 
 </body>
