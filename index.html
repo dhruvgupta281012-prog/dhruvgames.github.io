@@ -1,18 +1,18 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>REDLINE X | Games by Dhruv</title>
-<meta name="description" content="Discover REDLINE X, an offline arcade racing game developed by Games by Dhruv.">
+<title>Games by Dhruv | Official Game Studio</title>
+<meta name="description" content="Discover games developed by Dhruv. Explore REDLINE X and download exciting games.">
 
 <style>
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
@@ -28,6 +28,9 @@ header {
     align-items: center;
     background: #0c0c0c;
     border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .logo {
@@ -42,6 +45,7 @@ header {
 nav a {
     color: #ddd;
     text-decoration: none;
+    margin-left: 20px;
     font-size: 14px;
 }
 
@@ -50,35 +54,81 @@ nav a:hover {
 }
 
 .hero {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
     text-align: center;
-    padding: 55px 7%;
+    padding: 70px 20px;
     background: radial-gradient(ellipse, #481414, #080808 70%);
 }
 
 .hero h1 {
-    font-size: clamp(35px, 6vw, 55px);
-    margin-bottom: 12px;
+    font-size: clamp(36px, 6vw, 58px);
+    margin-bottom: 15px;
 }
 
 .hero p {
     color: #aaa;
+    margin-bottom: 30px;
+    font-size: 17px;
 }
 
-.container {
-    max-width: 950px;
-    margin: auto;
-    padding: 55px 20px;
+.button {
+    display: inline-block;
+    background: #ff3030;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
 }
 
-.cover {
-    width: 100%;
+.button:hover {
+    background: #d71919;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 65px 7%;
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.game {
+    background: #151515;
+    border: 1px solid #292929;
     border-radius: 12px;
-    border: 1px solid #333;
-    display: block;
+    overflow: hidden;
+    max-width: 650px;
 }
 
-.info {
-    margin-top: 35px;
+.game img {
+    width: 100%;
+    height: 300px;
+    display: block;
+    object-fit: cover;
+}
+
+.game-info {
+    padding: 25px;
+}
+
+.game-info h3 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.game-info p {
+    color: #aaa;
+    line-height: 1.7;
+    margin-bottom: 20px;
 }
 
 .status {
@@ -86,60 +136,71 @@ nav a:hover {
     color: #ff5555;
     background: #291010;
     border: 1px solid #713030;
-    padding: 7px 13px;
+    padding: 6px 12px;
     font-size: 12px;
     border-radius: 20px;
-    margin-bottom: 18px;
-}
-
-h2 {
-    font-size: 30px;
-    margin-bottom: 18px;
-}
-
-.description {
-    color: #aaa;
-    line-height: 1.8;
-    margin-bottom: 25px;
+    margin-bottom: 15px;
 }
 
 .features {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
-    margin: 25px 0 35px;
+    margin: 20px 0;
 }
 
 .feature {
-    background: #1c1c1c;
+    background: #242424;
     border: 1px solid #333;
-    padding: 11px 15px;
+    padding: 10px 15px;
     border-radius: 6px;
     color: #ddd;
     font-size: 13px;
 }
 
-.details {
-    background: #151515;
-    border: 1px solid #292929;
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
     border-radius: 10px;
-    padding: 25px;
-    margin-top: 35px;
+    border: 1px solid #333;
+    transition: 0.3s;
 }
 
-.details p {
+.gallery img:hover {
+    transform: scale(1.03);
+    border-color: #ff3030;
+}
+
+.download {
+    background: linear-gradient(120deg, #241010, #101010);
+    text-align: center;
+    border-top: 1px solid #292929;
+    border-bottom: 1px solid #292929;
+}
+
+.download p {
     color: #aaa;
-    margin: 13px 0;
+    margin: 15px auto 25px;
+    line-height: 1.7;
+    max-width: 550px;
 }
 
-.details strong {
-    color: white;
+.download-note {
+    color: #777;
+    font-size: 12px;
+    margin-top: 15px;
 }
 
 .about {
     background: #121212;
     text-align: center;
-    padding: 55px 20px;
 }
 
 .about p {
@@ -147,22 +208,6 @@ h2 {
     max-width: 650px;
     margin: auto;
     line-height: 1.8;
-}
-
-.button {
-    display: inline-block;
-    background: #ff3030;
-    color: white;
-    padding: 13px 25px;
-    border-radius: 6px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.button:hover {
-    background: #d71919;
-    transform: translateY(-3px);
 }
 
 footer {
@@ -176,18 +221,25 @@ footer {
 @media(max-width:600px) {
     header {
         padding: 17px 5%;
+        flex-direction: column;
+        gap: 16px;
     }
 
-    .logo {
-        font-size: 18px;
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
     }
 
-    .container {
-        padding: 35px 5%;
+    section {
+        padding: 45px 5%;
     }
 
-    h2 {
-        font-size: 25px;
+    .game img {
+        height: 220px;
+    }
+
+    .hero {
+        min-height: 320px;
     }
 }
 </style>
@@ -199,95 +251,150 @@ footer {
     <div class="logo">GAMES <span>BY DHRUV</span></div>
 
     <nav>
-        <a href="../index.html">HOME</a>
+        <a href="#home">Home</a>
+        <a href="#games">Games</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#download">Download</a>
+        <a href="#about">About</a>
     </nav>
 </header>
 
-<div class="hero">
-    <h1>REDLINE <span class="red">X</span></h1>
-    <p>Push Your Limits. Own The Race.</p>
+<!-- HERO SECTION -->
+
+<div class="hero" id="home">
+    <h1>GAMES BY <span class="red">DHRUV</span></h1>
+    <p>Created to Play. Built to Explore.</p>
+    <a href="#games" class="button">EXPLORE GAMES</a>
 </div>
 
-<main class="container">
+<!-- GAMES SECTION -->
 
-    <img
-        src="../redline-x-cover.png"
-        alt="REDLINE X Racing Game Cover"
-        class="cover"
-    >
+<section id="games">
 
-    <div class="info">
+    <h2 class="section-title">
+        FEATURED GAMES<span class="red">.</span>
+    </h2>
 
-        <span class="status">
-            ANDROID • OFFLINE RACING
-        </span>
+    <div class="game">
 
-        <h2>ABOUT THE <span class="red">GAME.</span></h2>
+        <img src="redline-x-cover.png"
+        alt="REDLINE X Racing Game">
 
-        <p class="description">
-            REDLINE X is an exciting 3D arcade racing game
-            developed by Games by Dhruv.
+        <div class="game-info">
 
-            Race against AI opponents, explore different
-            tracks, use nitro boosts and compete to become
-            the ultimate racing champion.
-        </p>
+            <span class="status">
+                ANDROID • OFFLINE RACING
+            </span>
 
-        <h2>GAME <span class="red">FEATURES.</span></h2>
+            <h3>REDLINE X</h3>
 
-        <div class="features">
-            <span class="feature">3D Racing</span>
-            <span class="feature">AI Opponents</span>
-            <span class="feature">Offline Gameplay</span>
-            <span class="feature">City Track</span>
-            <span class="feature">Desert Track</span>
-            <span class="feature">Mountain Track</span>
-            <span class="feature">Nitro Boost</span>
-            <span class="feature">Multiple Cars</span>
-            <span class="feature">3 Laps Racing</span>
-        </div>
+            <p>
+                Experience exciting arcade racing.
+                Race against AI opponents, explore different
+                tracks and become the ultimate champion!
+            </p>
 
-        <div class="details">
+            <div class="features">
+                <span class="feature">3D Racing</span>
+                <span class="feature">AI Opponents</span>
+                <span class="feature">Offline Gameplay</span>
+                <span class="feature">Multiple Tracks</span>
+                <span class="feature">Nitro Boost</span>
+            </div>
 
-            <h2>GAME <span class="red">INFORMATION.</span></h2>
-
-            <p><strong>Game Name:</strong> REDLINE X</p>
-            <p><strong>Developer:</strong> Games by Dhruv</p>
-            <p><strong>Platform:</strong> Android</p>
-            <p><strong>Game Type:</strong> Arcade Racing</p>
-            <p><strong>Mode:</strong> Offline</p>
-            <p><strong>Version:</strong> 1.0</p>
+            <a href="games/redline-x.html" class="button">
+                VIEW GAME
+            </a>
 
         </div>
-
     </div>
-
-</main>
-
-<section class="about">
-
-    <h2>DEVELOPED BY <span class="red">DHRUV</span></h2>
-
-    <p>
-        Games by Dhruv is an independent game development
-        brand focused on creating exciting gaming
-        experiences with creativity, imagination and innovation.
-    </p>
-
-    <br>
-
-    <a href="../index.html" class="button">
-        BACK TO HOME
-    </a>
 
 </section>
 
+<!-- GAMEPLAY GALLERY -->
+
+<section id="gallery">
+
+    <h2 class="section-title">
+        GAMEPLAY <span class="red">GALLERY.</span>
+    </h2>
+
+    <div class="gallery">
+
+        <img src="gameplay1.png"
+        alt="REDLINE X Gameplay 1">
+
+        <img src="gameplay2.png"
+        alt="REDLINE X Gameplay 2">
+
+        <img src="gameplay3.png"
+        alt="REDLINE X Gameplay 3">
+
+    </div>
+
+</section>
+
+<!-- DOWNLOAD SECTION -->
+
+<section class="download" id="download">
+
+    <h2 class="section-title">
+        DOWNLOAD <span class="red">REDLINE X</span>
+    </h2>
+
+    <p>
+        Get ready to race! Download REDLINE X for Android
+        and experience exciting offline arcade racing.
+        Challenge AI opponents and explore different tracks.
+    </p>
+
+    <a
+    href="https://github.com/dhruvgupta281012-prog/dhruvgames.github.io/releases/download/v1.0/REDLINE.X.apk"
+    class="button"
+    download="REDLINE.X.apk">
+
+        DOWNLOAD REDLINE X
+
+    </a>
+
+    <p class="download-note">
+        Android APK • Version 1.0 • 106 MB
+    </p>
+
+</section>
+
+<!-- ABOUT SECTION -->
+
+<section class="about" id="about">
+
+    <h2 class="section-title">
+        ABOUT <span class="red">DEVELOPER</span>
+    </h2>
+
+    <p>
+        Welcome to Games by Dhruv, an independent
+        game development brand focused on creating
+        exciting gaming experiences.
+
+        Our goal is to build games that bring
+        entertainment, creativity and fun to players.
+        We believe in creating games with imagination,
+        passion and innovation.
+    </p>
+
+</section>
+
+<!-- FOOTER -->
+
 <footer>
+
     © 2026 Games by Dhruv. All Rights Reserved.
+
     <br><br>
+
     Created by Dhruv
+
 </footer>
 
 </body>
-</html>
-```
+</html> 
