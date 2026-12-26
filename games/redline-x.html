@@ -1,10 +1,12 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>REDLINE X | GAMES BY DHRUV</title>
+
+<title>REDLINE X | Games by Dhruv</title>
+<meta name="description" content="Discover REDLINE X, an offline arcade racing game developed by Games by Dhruv.">
 
 <style>
 * {
@@ -20,121 +22,172 @@ body {
 }
 
 header {
-    padding: 22px 8%;
-    border-bottom: 1px solid #222;
+    padding: 20px 7%;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    background: #0c0c0c;
+    border-bottom: 1px solid #292929;
 }
 
 .logo {
-    font-size: 22px;
+    font-size: 23px;
     font-weight: bold;
 }
 
-.logo span {
-    color: #ed1c24;
+.red, .logo span {
+    color: #ff3030;
 }
 
-header a {
-    color: white;
+nav a {
+    color: #ddd;
     text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #ff3030;
 }
 
 .hero {
-    padding: 65px 8%;
     text-align: center;
+    padding: 55px 7%;
+    background: radial-gradient(ellipse, #481414, #080808 70%);
 }
 
-.hero img {
+.hero h1 {
+    font-size: clamp(35px, 6vw, 55px);
+    margin-bottom: 12px;
+}
+
+.hero p {
+    color: #aaa;
+}
+
+.container {
+    max-width: 950px;
+    margin: auto;
+    padding: 55px 20px;
+}
+
+.cover {
     width: 100%;
-    max-width: 850px;
     border-radius: 12px;
     border: 1px solid #333;
+    display: block;
 }
 
-.tag {
-    color: #ed1c24;
+.info {
     margin-top: 35px;
-    font-weight: bold;
-    letter-spacing: 3px;
 }
 
-h1 {
-    font-size: clamp(38px, 7vw, 70px);
-    margin: 15px 0;
-}
-
-.description {
-    color: #aaa;
-    line-height: 1.7;
-    max-width: 650px;
-    margin: 0 auto 28px;
-}
-
-.button {
+.status {
     display: inline-block;
-    background: #ed1c24;
-    color: white;
-    padding: 15px 30px;
-    border-radius: 5px;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-.button:hover {
-    background: #b90008;
-}
-
-section {
-    padding: 45px 8%;
-    text-align: center;
+    color: #ff5555;
+    background: #291010;
+    border: 1px solid #713030;
+    padding: 7px 13px;
+    font-size: 12px;
+    border-radius: 20px;
+    margin-bottom: 18px;
 }
 
 h2 {
     font-size: 30px;
+    margin-bottom: 18px;
+}
+
+.description {
+    color: #aaa;
+    line-height: 1.8;
     margin-bottom: 25px;
 }
 
 .features {
     display: flex;
-    justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 12px;
+    margin: 25px 0 35px;
 }
 
 .feature {
+    background: #1c1c1c;
+    border: 1px solid #333;
+    padding: 11px 15px;
+    border-radius: 6px;
+    color: #ddd;
+    font-size: 13px;
+}
+
+.details {
     background: #151515;
     border: 1px solid #292929;
-    padding: 20px;
-    border-radius: 8px;
-    min-width: 140px;
+    border-radius: 10px;
+    padding: 25px;
+    margin-top: 35px;
 }
 
-.gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
+.details p {
+    color: #aaa;
+    margin: 13px 0;
 }
 
-.gallery img {
-    width: 100%;
-    border-radius: 8px;
+.details strong {
+    color: white;
+}
+
+.about {
+    background: #121212;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.about p {
+    color: #aaa;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+.button {
+    display: inline-block;
+    background: #ff3030;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #d71919;
+    transform: translateY(-3px);
 }
 
 footer {
-    padding: 25px;
     text-align: center;
+    padding: 25px;
     color: #777;
-    border-top: 1px solid #222;
+    border-top: 1px solid #252525;
+    font-size: 13px;
 }
 
-@media(max-width: 600px) {
+@media(max-width:600px) {
     header {
-        padding: 18px 5%;
+        padding: 17px 5%;
     }
-    .hero, section {
-        padding: 40px 5%;
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .container {
+        padding: 35px 5%;
+    }
+
+    h2 {
+        font-size: 25px;
     }
 }
 </style>
@@ -144,56 +197,97 @@ footer {
 
 <header>
     <div class="logo">GAMES <span>BY DHRUV</span></div>
-    <a href="../index.html">HOME</a>
+
+    <nav>
+        <a href="../index.html">HOME</a>
+    </nav>
 </header>
 
 <div class="hero">
-
-    <img src="../redline-x-cover.png" alt="REDLINE X Game Cover">
-
-    <p class="tag">OFFICIAL GAME</p>
-
-    <h1>REDLINE X</h1>
-
-    <p class="description">
-        Experience exciting arcade racing in a 3D world.
-        Race against AI opponents, explore different tracks
-        and compete for victory.
-    </p>
-
-    <a class="button"
-       href="https://github.com/dhruvgupta281012-prog/dhruvgames.github.io/releases/download/v1.0/REDLINE.X.apk">
-       DOWNLOAD GAME
-    </a>
-
+    <h1>REDLINE <span class="red">X</span></h1>
+    <p>Push Your Limits. Own The Race.</p>
 </div>
 
-<section>
-    <h2>GAME FEATURES</h2>
+<main class="container">
 
-    <div class="features">
-        <div class="feature">3D Racing</div>
-        <div class="feature">Offline Mode</div>
-        <div class="feature">8 Racers</div>
-        <div class="feature">3 Laps</div>
-        <div class="feature">Nitro Boost</div>
-        <div class="feature">Multiple Tracks</div>
+    <img
+        src="../redline-x-cover.png"
+        alt="REDLINE X Racing Game Cover"
+        class="cover"
+    >
+
+    <div class="info">
+
+        <span class="status">
+            ANDROID • OFFLINE RACING
+        </span>
+
+        <h2>ABOUT THE <span class="red">GAME.</span></h2>
+
+        <p class="description">
+            REDLINE X is an exciting 3D arcade racing game
+            developed by Games by Dhruv.
+
+            Race against AI opponents, explore different
+            tracks, use nitro boosts and compete to become
+            the ultimate racing champion.
+        </p>
+
+        <h2>GAME <span class="red">FEATURES.</span></h2>
+
+        <div class="features">
+            <span class="feature">3D Racing</span>
+            <span class="feature">AI Opponents</span>
+            <span class="feature">Offline Gameplay</span>
+            <span class="feature">City Track</span>
+            <span class="feature">Desert Track</span>
+            <span class="feature">Mountain Track</span>
+            <span class="feature">Nitro Boost</span>
+            <span class="feature">Multiple Cars</span>
+            <span class="feature">3 Laps Racing</span>
+        </div>
+
+        <div class="details">
+
+            <h2>GAME <span class="red">INFORMATION.</span></h2>
+
+            <p><strong>Game Name:</strong> REDLINE X</p>
+            <p><strong>Developer:</strong> Games by Dhruv</p>
+            <p><strong>Platform:</strong> Android</p>
+            <p><strong>Game Type:</strong> Arcade Racing</p>
+            <p><strong>Mode:</strong> Offline</p>
+            <p><strong>Version:</strong> 1.0</p>
+
+        </div>
+
     </div>
-</section>
 
-<section>
-    <h2>GAMEPLAY GALLERY</h2>
+</main>
 
-    <div class="gallery">
-        <img src="../gameplay1.png" alt="Gameplay 1">
-        <img src="../gameplay2.png" alt="Gameplay 2">
-        <img src="../gameplay3.png" alt="Gameplay 3">
-    </div>
+<section class="about">
+
+    <h2>DEVELOPED BY <span class="red">DHRUV</span></h2>
+
+    <p>
+        Games by Dhruv is an independent game development
+        brand focused on creating exciting gaming
+        experiences with creativity, imagination and innovation.
+    </p>
+
+    <br>
+
+    <a href="../index.html" class="button">
+        BACK TO HOME
+    </a>
+
 </section>
 
 <footer>
-    © 2026 GAMES BY DHRUV. All Rights Reserved.
+    © 2026 Games by Dhruv. All Rights Reserved.
+    <br><br>
+    Created by Dhruv
 </footer>
 
 </body>
 </html>
+```
