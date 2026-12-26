@@ -85,6 +85,7 @@ nav a:hover {
     text-decoration: none;
     font-weight: bold;
     transition: 0.3s;
+    border: none;
 }
 
 .button:hover {
@@ -192,10 +193,10 @@ section {
     max-width: 550px;
 }
 
-.disabled {
-    background: #444;
-    color: #bbb;
-    cursor: not-allowed;
+.download-note {
+    color: #777;
+    font-size: 12px;
+    margin-top: 15px;
 }
 
 .about {
@@ -227,6 +228,7 @@ footer {
 
     nav a {
         margin: 0 7px;
+        font-size: 12px;
     }
 
     section {
@@ -258,14 +260,21 @@ footer {
     </nav>
 </header>
 
+<!-- HERO SECTION -->
+
 <div class="hero" id="home">
     <h1>GAMES BY <span class="red">DHRUV</span></h1>
     <p>Created to Play. Built to Explore.</p>
     <a href="#games" class="button">EXPLORE GAMES</a>
 </div>
 
+<!-- GAMES SECTION -->
+
 <section id="games">
-    <h2 class="section-title">FEATURED GAMES<span class="red">.</span></h2>
+
+    <h2 class="section-title">
+        FEATURED GAMES<span class="red">.</span>
+    </h2>
 
     <div class="game">
 
@@ -274,14 +283,16 @@ footer {
 
         <div class="game-info">
 
-            <span class="status">ANDROID • OFFLINE RACING</span>
+            <span class="status">
+                ANDROID • OFFLINE RACING
+            </span>
 
             <h3>REDLINE X</h3>
 
             <p>
                 Experience exciting arcade racing.
                 Race against AI opponents, explore different
-                tracks and become the ultimate champion.
+                tracks and become the ultimate champion!
             </p>
 
             <div class="features">
@@ -289,25 +300,42 @@ footer {
                 <span class="feature">AI Opponents</span>
                 <span class="feature">Offline Gameplay</span>
                 <span class="feature">Multiple Tracks</span>
+                <span class="feature">Nitro Boost</span>
             </div>
 
-            <a href="#download" class="button">VIEW GAME</a>
+            <a href="#download" class="button">
+                VIEW GAME
+            </a>
 
         </div>
     </div>
+
 </section>
 
+<!-- GAMEPLAY GALLERY -->
+
 <section id="gallery">
+
     <h2 class="section-title">
         GAMEPLAY <span class="red">GALLERY.</span>
     </h2>
 
     <div class="gallery">
-        <img src="gameplay1.png" alt="REDLINE X Gameplay 1">
-        <img src="gameplay2.png" alt="REDLINE X Gameplay 2">
-        <img src="gameplay3.png" alt="REDLINE X Gameplay 3">
+
+        <img src="gameplay1.png"
+        alt="REDLINE X Gameplay 1">
+
+        <img src="gameplay2.png"
+        alt="REDLINE X Gameplay 2">
+
+        <img src="gameplay3.png"
+        alt="REDLINE X Gameplay 3">
+
     </div>
+
 </section>
+
+<!-- DOWNLOAD SECTION -->
 
 <section class="download" id="download">
 
@@ -316,15 +344,27 @@ footer {
     </h2>
 
     <p>
-        Get ready to race! Download REDLINE X
-        for Android and experience exciting offline racing.
+        Get ready to race! Download REDLINE X for Android
+        and experience exciting offline arcade racing.
+        Challenge AI opponents and explore different tracks.
     </p>
 
-    <span class="button disabled">
-        DOWNLOAD COMING SOON
-    </span>
+    <a
+    href="https://github.com/dhruvgupta281012-prog/dhruvgames.github.io/releases/download/v1.0/REDLINE.X.apk"
+    class="button"
+    download="REDLINE.X.apk">
+
+        DOWNLOAD REDLINE X
+
+    </a>
+
+    <p class="download-note">
+        Android APK • Version 1.0 • 106 MB
+    </p>
 
 </section>
+
+<!-- ABOUT SECTION -->
 
 <section class="about" id="about">
 
@@ -339,14 +379,22 @@ footer {
 
         Our goal is to build games that bring
         entertainment, creativity and fun to players.
+        We believe in creating games with imagination,
+        passion and innovation.
     </p>
 
 </section>
 
+<!-- FOOTER -->
+
 <footer>
+
     © 2026 Games by Dhruv. All Rights Reserved.
+
     <br><br>
+
     Created by Dhruv
+
 </footer>
 
 </body>
